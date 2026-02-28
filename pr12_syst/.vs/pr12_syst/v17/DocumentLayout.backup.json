@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\system\\\u041C\u0435\u0437\u0435\u043D\u0446\u0435\u0432\\pr12_syst\\pr12_syst\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A50E592-7B5C-4522-BCFB-A2C5DCB2CAF0}|pr12_syst.vcxproj|C:\\system\\\u041C\u0435\u0437\u0435\u043D\u0446\u0435\u0432\\pr12_syst\\pr12_syst\\pr12_syst.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5A50E592-7B5C-4522-BCFB-A2C5DCB2CAF0}|pr12_syst.vcxproj|solutionrelative:pr12_syst.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{649663A9-19C0-4600-B90B-F4A7873C8EC3}|..\\Client\\Client.vcxproj|C:\\system\\\u041C\u0435\u0437\u0435\u043D\u0446\u0435\u0432\\pr12_syst\\Client\\Client.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Client.cpp",
+              "DocumentMoniker": "C:\\system\\\u041C\u0435\u0437\u0435\u043D\u0446\u0435\u0432\\pr12_syst\\Client\\Client.cpp",
+              "RelativeDocumentMoniker": "..\\Client\\Client.cpp",
+              "ToolTip": "C:\\system\\\u041C\u0435\u0437\u0435\u043D\u0446\u0435\u0432\\pr12_syst\\Client\\Client.cpp",
+              "RelativeToolTip": "..\\Client\\Client.cpp",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-28T03:55:29.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "pr12_syst.cpp",
+              "DocumentMoniker": "C:\\system\\\u041C\u0435\u0437\u0435\u043D\u0446\u0435\u0432\\pr12_syst\\pr12_syst\\pr12_syst.cpp",
+              "RelativeDocumentMoniker": "pr12_syst.cpp",
+              "ToolTip": "C:\\system\\\u041C\u0435\u0437\u0435\u043D\u0446\u0435\u0432\\pr12_syst\\pr12_syst\\pr12_syst.cpp",
+              "RelativeToolTip": "pr12_syst.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-28T03:54:36.95Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

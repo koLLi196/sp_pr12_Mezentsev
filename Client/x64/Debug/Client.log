@@ -1,0 +1,4 @@
+﻿  Client.cpp
+C:\system\Мезенцев\pr12_syst\Client\Client.cpp(5,10): warning C4067: непредвиденные лексемы за директивой препроцессора, требуется newline
+C:\system\Мезенцев\pr12_syst\Client\Client.cpp(15,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Client.vcxproj -> C:\system\Мезенцев\pr12_syst\pr12_syst\x64\Debug\Client.exe

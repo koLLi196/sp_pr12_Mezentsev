@@ -1,0 +1,3 @@
+﻿  pr12_syst.cpp
+C:\system\Мезенцев\pr12_syst\pr12_syst\pr12_syst.cpp(16,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  pr12_syst.vcxproj -> C:\system\Мезенцев\pr12_syst\pr12_syst\x64\Debug\pr12_syst.exe
